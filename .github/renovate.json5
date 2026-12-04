@@ -11,7 +11,7 @@
     title: "Renovate Dashboard",
     pinned: true,
   },
-  minimumReleaseAge: "1 day",
+  minimumReleaseAge: "6 hours",
   minimumReleaseAgeBehaviour: "timestamp-optional",
   schedule: [
     "* * * * *",
